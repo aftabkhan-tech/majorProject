@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in — Social Media Marketing &amp; Video Editing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Edit<span>karo</span>.in</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="timeline" id="timelineBar"></div>
+
+<header class="hero" id="home">
+  <div class="eyebrow">Social Media Marketing · Video Editing</div>
+  <h1>We cut the noise.<br>You keep the story.</h1>
+  <p>Editkaro.in edits, grades and ships video content for brands, creators and teams — short form, long form, gaming, sport, ads and more.</p>
+
+  <!-- ================= EMAIL COLLECTOR FORM (Home Page) ================= -->
+  <div class="subscribe-box">
+    <h3 style="font-size:1rem;margin-top:36px;">Get edit tips in your inbox</h3>
+    <form class="inline-form" id="emailForm" novalidate>
+      <input type="email" id="subEmail" placeholder="you@studio.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div class="form-msg" id="emailMsg"></div>
+  </div>
+</header>
+
+<!-- ================= PORTFOLIO PAGE ================= -->
+<section id="portfolio">
+  <div class="section-label">Portfolio</div>
+  <h2>Work, sorted by category</h2>
+  <div class="cat-grid">
+    <div class="cat-card"><h3>Short Form</h3><p>Reels &amp; TikTok cuts</p></div>
+    <div class="cat-card"><h3>Long Form</h3><p>YouTube &amp; podcasts</p></div>
+    <div class="cat-card"><h3>Gaming Videos</h3><p>Montages &amp; highlights</p></div>
+    <div class="cat-card"><h3>Football Edits</h3><p>Match highlight reels</p></div>
+    <div class="cat-card"><h3>eCommerce Ads</h3><p>Product launch films</p></div>
+    <div class="cat-card"><h3>Documentary Style</h3><p>Long-form storytelling</p></div>
+    <div class="cat-card"><h3>Color Grading</h3><p>Look &amp; mood passes</p></div>
+    <div class="cat-card"><h3>Anime Videos</h3><p>AMV style edits</p></div>
+    <div class="cat-card"><h3>Ads</h3><p>Paid social creative</p></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT US PAGE ================= -->
+<section id="about">
+  <div class="section-label">About Us</div>
+  <h2>Small team, fast turnaround</h2>
+  <p style="color:var(--muted); max-width:600px;">Editkaro.in is run by a small crew of editors and marketers who believe good editing is invisible — the story should be the only thing the viewer notices. Our mission is fast, consistent, on-brand video for every client.</p>
+</section>
+
+<!-- ================= CONTACT US PAGE ================= -->
+<section id="contact">
+  <div class="section-label">Contact Us</div>
+  <div class="contact-wrap">
+    <div>
+      <h2>Tell us about your project</h2>
+      <p style="color:var(--muted);">Fill the form and our team gets back within 24 hours. Your details are saved so we never lose a lead.</p>
+    </div>
+    <form id="contactForm" novalidate>
+      <div class="field">
+        <label for="cName">Name</label>
+        <input type="text" id="cName" name="name">
+        <div class="field-err" id="err-cName"></div>
+      </div>
+      <div class="field">
+        <label for="cEmail">Email</label>
+        <input type="email" id="cEmail" name="email">
+        <div class="field-err" id="err-cEmail"></div>
+      </div>
+      <div class="field">
+        <label for="cPhone">Phone</label>
+        <input type="tel" id="cPhone" name="phone" placeholder="10 digit number">
+        <div class="field-err" id="err-cPhone"></div>
+      </div>
+      <div class="field">
+        <label for="cMsg">Message</label>
+        <textarea id="cMsg" name="message"></textarea>
+        <div class="field-err" id="err-cMsg"></div>
+      </div>
+      <button type="submit" class="submit-btn">Send Message</button>
+      <div class="form-msg" id="contactMsg"></div>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Editkaro.in — Built as a B.Tech web development project.</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
